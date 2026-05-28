@@ -1,0 +1,21 @@
+# Build output
+dist/
+*.exe
+*.dll
+*.o
+*.obj
+*.pdb
+
+# Local/editor files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.bak
+*.bak-test
+*.tmp
+*.log
